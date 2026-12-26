@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายการ Events</title>
+</head>
+{% comment "" %} context {% endcomment %}
+
+<body>
+    <h1>ราคา</h1>
+    <ul>
+        {% for data in datas %}
+        <li> {{data.id}} {{data.title}} {{data.price}} {{data.available_ticket}}</li>
+        {% empty %}
+        <li>ไม่มีรายการ</li>
+        {% endfor %}
+    </ul>
+</body>
+
+</html>

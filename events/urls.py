@@ -1,9 +1,6 @@
-from django.contrib import admin
-from django.urls import path, include
+from django.urls import path
+from . import views
 
 urlpatterns = [
-    path('admin/', admin.ste.urls),
-    path('event/', include('event.urls')),
-    path('order/', include('order.urls')),
-    path('payment/', include('payment.urls'))
+    path("", views.events_list, name='event_list')
 ]
