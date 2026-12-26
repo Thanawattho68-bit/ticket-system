@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %} รายการ Order {% endblock %}
+
+{% block contents %}
+<h1>รายการ Order</h1>
+<ul>
+    {% for order in datas %}
+    <li> {{ order.id }} {{ order.event }} {{ order.customer_email }} {{ order.quantity }}</li>
+    {% empty %}
+    <li> ไม่มีรายการ </li>
+    {% endfor %}
+</ul>
+{% endblock %}

@@ -1,22 +1,14 @@
-<!DOCTYPE html>
-<html lang="th">
+{% extends "base.html" %}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>รายการ Events</title>
-</head>
-{% comment "" %} context {% endcomment %}
+{% block title %} รายการ Events {% endblock %}
 
-<body>
-    <h1>ราคา</h1>
-    <ul>
-        {% for data in datas %}
-        <li> {{data.id}} {{data.title}} {{data.price}} {{data.available_ticket}}</li>
-        {% empty %}
-        <li>ไม่มีรายการ</li>
-        {% endfor %}
-    </ul>
-</body>
-
-</html>
+{% block contents %}
+<h1>ราคาการคอนเสิร์ท</h1>
+<ul>
+    {% for data in datas %}
+    <li> {{ data.id }} {{ data.title }} {{ data.price }} {{ data.avilable_ticket }}</li>
+    {% empty %}
+    <li> ไม่มีรายการ </li>
+    {% endfor %}
+</ul>
+{% endblock %}
